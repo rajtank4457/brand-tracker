@@ -2,15 +2,12 @@
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/c7019354-bdf7-4948-bda7-58f333624dd7
+**URL**: https://brand-tracker.netlify.app/
 
 ## How can I edit this code?
 
 There are several ways of editing your application.
 
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/c7019354-bdf7-4948-bda7-58f333624dd7) and start prompting.
 
 Changes made via Lovable will be committed automatically to this repo.
 
